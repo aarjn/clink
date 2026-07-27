@@ -1,5 +1,6 @@
 {
-  "name": "se-2",
+  "name": "clink",
+  "description": "Players lock USDC or ARC for a duration they choose. The locked funds are deployed into yield sources. All yield flows into a persistent house pot rather than back to the depositor. The pot is itself staked, so it compounds continuously. During the lockup, players have a small chance of winning a share of the pot; at the end of the term, everyone withdraws their principal in full. You never lose your money.",
   "version": "0.0.1",
   "private": true,
   "workspaces": {
